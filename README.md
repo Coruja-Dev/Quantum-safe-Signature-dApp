@@ -72,4 +72,4 @@ Written with AI assistance (Claude Code).
 
 ## License
 
-MIT
+[PolyForm Strict License 1.0.0](LICENSE): noncommercial use only, with no distribution, changes or derivative works.
