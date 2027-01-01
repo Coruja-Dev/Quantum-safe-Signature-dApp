@@ -6,7 +6,7 @@
     "typecheck": "tsc --noEmit",
     "fixture": "node scripts/generate-fixture.ts"
   },
-  "license": "MIT",
+  "license": "PolyForm-Strict-1.0.0",
   "type": "module",
   "dependencies": {
     "ethers": "^6.18.0"
